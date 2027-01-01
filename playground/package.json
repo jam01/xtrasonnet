@@ -17,8 +17,8 @@
     "@codemirror/state": "^6.7.6",
     "@codemirror/view": "^6.44.5",
     "@lezer/highlight": "^1.2.5",
-    "@rollup/plugin-node-resolve": "^16.0.3",
+    "@rollup/plugin-node-resolve": "^16.1.0",
     "codemirror": "^6.0.2",
-    "rollup": "^4.68.9"
+    "rollup": "^5.2.1"
   }
 }
